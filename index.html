@@ -312,9 +312,14 @@
     </main>
 
     <footer class="bg-slate-950 border-t border-white/5 py-8 text-center">
-        <p class="text-slate-600 font-mono text-sm">&copy; 2025 Mayank G. Salunke. All rights reserved.</p>
-    </footer>
+<p class="text-slate-600 font-mono text-sm">
+  &copy; <span id="year"></span> Mayank G. Salunke. All rights reserved.
+</p>
+   </footer>
 
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script> 
     <script>
         // Typing Effect
         const text = "Pentester | VAPT Specialist | Forensic Analyst";
